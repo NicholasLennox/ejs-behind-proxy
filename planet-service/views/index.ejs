@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Planets</title>
+  <link rel='stylesheet' href='<%= baseUrl %>/stylesheets/style.css' />
+</head>
+
+<body>
+  <h1>Planets</h1>
+  <ul>
+    <% planets.forEach(planet=> { %>
+      <li>
+        <span>Name: <%= planet.name %> </span>
+        -
+        <span>Climate: <%= planet.climate %></span>
+      </li>
+      <% }) %>
+  </ul>
+  <a href="<%= baseUrl %>/add">Add a new planet</a>
+</body>
+
+</html>
